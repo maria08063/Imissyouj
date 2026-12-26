@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peonies for you</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Dancing+Script:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+<div id="sky" aria-hidden="true"></div>
+<button id="music" class="small" aria-pressed="false">♪ Music off</button>
+
+<section class="intro-screen" id="intro" aria-labelledby="intro-title">
+  <div class="intro-content">
+    <p class="intro-flower" aria-hidden="true">🌸</p>
+    <h1 id="intro-title">You wanna see the flowers?</h1>
+    <p class="intro-message" id="intro-message" aria-live="polite"></p>
+    <div class="intro-actions">
+      <button id="yes-flowers">Yes 🌷</button>
+      <button id="no-flowers" class="no-button" style="--no-scale:1">No</button>
+    </div>
+  </div>
+</section>
+
+<main id="flowers" tabindex="-1">
+  <section class="hero">
+    <div class="stage">
+      <div id="glow" aria-hidden="true"></div>
+      <svg id="bouquet" viewBox="0 0 600 720" role="img" aria-label="A bouquet of pink and white peonies wrapped in cream paper"></svg>
+    </div>
+    <p class="caption">A little reminder that you deserve beautiful things. 🌸</p>
+    <button id="replay" class="small">↻ Bloom again</button>
+  </section>
+
+  <section class="letter-area" id="letter">
+    <button id="read" aria-expanded="false" aria-controls="fold">Read the Letter 💌</button>
+    <article class="paper">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+      <div class="envelope" aria-hidden="true">♡</div>
+      <h1>A Letter For You</h1>
+      <div id="fold" inert>
+        <div class="text">
+<p>Hey,</p>
+<p>I just want to remind you that you don't always have to pretend that everything is okay.</p>
+<p>I know there are times when you choose to keep things to yourself, when you smile even though something might be weighing heavily on your heart. Maybe there are things you're not ready to talk about, and that's okay. I won't force you to explain anything or share something before you're comfortable.</p>
+<p>I just want you to know that you don't have to figure everything out all at once. You can take your time. You don't have to rush your healing, hide your feelings, or pretend to be strong every single day.</p>
+<p>Whenever you're ready to talk, I'll be here to listen. Whether it takes days, weeks, or however long you need, I'll respect your pace. I won't pressure you. I just hope you remember that you don't have to carry everything alone.</p>
+<p>And please, don't be too hard on yourself. Life can be exhausting sometimes. There will be days when everything feels heavy, when things don't go as planned, and when you start questioning whether things will ever get better.</p>
+<p>But I hope you never forget that even when life gets difficult, it is still worth living. There are still beautiful mornings waiting for you, places you haven't seen, little moments you haven't experienced, people you haven't met, and happiness you haven't discovered yet.</p>
+<p>You don't have to have everything figured out right now. Just take things one day at a time. Even the smallest progress matters. Even getting through a difficult day is something worth being proud of.</p>
+<p>I hope you give yourself the same kindness and understanding that you so easily give to others. Please take care of yourself, get enough rest, eat properly, and remember that your feelings matter too.</p>
+<p>You deserve peace, genuine happiness, and a life that doesn't always feel like a battle.</p>
+<p>And whenever you feel ready, I'll be here. No rush, no pressure, just someone willing to listen.</p>
+<p>Take your time. You matter more than you know.</p>
+<p class="sign">With care,<br>Kent</p>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>Made with care, just for you. ♡</footer>
+<script src="script.js"></script>
+</body>
+</html>

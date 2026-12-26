@@ -1,0 +1,53 @@
+:root{--blush:#F4C6D0;--dusty:#DFA0AE;--pale:#FCE8ED;--cream:#FFF9F2;--sage:#A7B99A;--deep:#9D5369;--text:#59434A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{color:var(--text);font-family:Poppins,sans-serif;font-weight:300;background:linear-gradient(160deg,var(--cream),var(--pale),var(--cream));background-size:100% 250%;animation:breathe 18s ease-in-out infinite alternate;overflow-x:hidden}
+main{position:relative;z-index:1}
+body.intro-active main,body.intro-active footer,body.intro-active #music{display:none}
+.intro-screen{position:relative;z-index:3;display:grid;min-height:100vh;min-height:100svh;place-items:center;padding:24px;text-align:center}
+.intro-screen[hidden]{display:none}
+.intro-content{width:min(100%,560px);padding:clamp(28px,7vw,56px);border:1px solid #f4c6d080;border-radius:24px;background:#fff9f2d9;box-shadow:0 20px 60px #9d536920}
+.intro-flower{margin-bottom:12px;font-size:3rem}
+.intro-screen h1{margin-bottom:12px}
+.intro-message{min-height:1.7em;margin:0 auto 22px;color:var(--deep);font:italic 500 1.25rem 'Cormorant Garamond',serif}
+.intro-actions{display:flex;justify-content:center;align-items:center;gap:18px;min-height:52px}
+.no-button{transform:scale(var(--no-scale,1))}
+.no-button:hover{transform:scale(var(--no-scale,1)) translateY(-2px)}
+.hero{text-align:center;padding:12px 16px 40px}
+.stage{position:relative;width:min(600px,100%,66vh);min-width:min(320px,100%);margin:auto;animation:float 7s ease-in-out infinite}
+#bouquet{width:100%;display:block;overflow:visible;filter:drop-shadow(0 18px 22px #9d536930)}
+#glow{position:absolute;inset:0}
+#glow i{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 12px 5px var(--blush);animation:twinkle 4s ease-in-out infinite}
+.bloom{animation:bloom 2.4s cubic-bezier(.2,.8,.3,1) both}
+.sway{animation:sway 6s ease-in-out infinite alternate}
+.caption{font:italic 500 clamp(1.3rem,4vw,1.7rem) 'Cormorant Garamond',serif;margin:14px auto;max-width:30ch}
+button{font:400 1rem Poppins,sans-serif;color:#fff;background:var(--deep);border:1px solid var(--deep);border-radius:40px;padding:13px 30px;cursor:pointer;box-shadow:0 8px 20px #9d536940;transition:transform .2s}
+button:hover{transform:translateY(-2px)}
+button:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+button.small{font-size:.8rem;padding:7px 16px;background:#fffc;color:var(--deep);border-color:var(--blush);box-shadow:none}
+#music{position:fixed;top:12px;right:12px;z-index:5}
+.letter-area{text-align:center;padding:10px 14px 50px;perspective:1200px}
+.paper{position:relative;max-width:700px;margin:34px auto 0;padding:46px clamp(22px,7vw,70px);background:var(--cream) repeating-linear-gradient(0deg,transparent 0 3px,#9d536906 3px 4px);border:1px solid var(--blush);outline:1px solid var(--blush);outline-offset:-10px;border-radius:6px;box-shadow:0 2px 4px #59434a18,0 22px 45px #59434a24}
+h1{font:500 clamp(2rem,7vw,2.8rem) 'Cormorant Garamond',serif;color:var(--deep)}
+.envelope{width:64px;height:42px;margin:0 auto 14px;border:1px solid var(--dusty);border-radius:4px;background:linear-gradient(to bottom right,transparent 49.5%,var(--blush) 50%) left/50% 60% no-repeat,linear-gradient(to bottom left,transparent 49.5%,var(--blush) 50%) right top/50% 60% no-repeat,var(--pale);color:var(--deep);line-height:58px}
+#fold{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows 1.8s ease,opacity 2s ease .5s}
+.text{overflow:hidden;text-align:left;font:500 clamp(1.25rem,4.4vw,1.45rem)/1.65 'Dancing Script',cursive}
+.text p{margin-top:1em}
+.text .sign{text-align:right;font-weight:700;color:var(--deep)}
+.open #fold{grid-template-rows:1fr;opacity:1}
+.open .paper{animation:unfold 1.4s ease}
+.corner{position:absolute;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#e9c27d 0 7%,var(--deep) 9% 13%,transparent 15%),radial-gradient(circle at 50% 22%,var(--dusty) 0 24%,transparent 26%),radial-gradient(circle at 78% 42%,var(--blush) 0 24%,transparent 26%),radial-gradient(circle at 68% 74%,var(--dusty) 0 24%,transparent 26%),radial-gradient(circle at 32% 74%,var(--blush) 0 24%,transparent 26%),radial-gradient(circle at 22% 42%,var(--dusty) 0 24%,transparent 26%);opacity:.75}
+.tl{top:-16px;left:-12px}.tr{top:-16px;right:-12px}.bl{bottom:-16px;left:-12px}.br{bottom:-16px;right:-12px}
+footer{position:relative;text-align:center;padding:24px;font-size:.85rem;color:var(--deep)}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+.petal,.heart{position:absolute;top:-30px;animation:fall linear forwards}
+.petal{width:14px;height:18px;border-radius:80% 10% 70% 40%;background:linear-gradient(140deg,#fff,var(--dusty));opacity:.75}
+.heart{color:var(--dusty);opacity:.6}
+@keyframes fall{to{transform:translate(80px,110vh) rotate(420deg)}}
+@keyframes bloom{from{transform:scale(.25) rotate(-35deg);opacity:0}}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:.9;transform:translateY(-14px)}}
+@keyframes unfold{from{transform:rotateX(-18deg) scale(.96);transform-origin:top}to{transform-origin:top}}
+@keyframes breathe{to{background-position:0 100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#sky,#glow{display:none}}
